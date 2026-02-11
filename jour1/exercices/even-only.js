@@ -1,0 +1,36 @@
+// Dans cet exercice, vous devrez afficher dans la console tous les nombres pairs compris entre 1 et 20 inclus.
+
+// Vous aurez besoin de l'opérateur % (modulo)
+
+// Créez un fichier even-only.js
+
+// Copiez / collez le code suivant dans votre fichier.
+
+const limit = 20;
+
+// début de votre code
+
+for (let i = 1; i <= 20; i+=2) {
+  console.log(i % 2);
+}
+
+// fin de votre code
+
+
+
+// Attention !
+// Vous ne pouvez écrire du code qu'entre les deux commentaires.
+
+// Résultat attendu dans le terminal :
+
+// JavaScript
+// 2
+// 4
+// 6
+// 8
+// 10
+// 12
+// 14
+// 16
+// 18
+// 20
